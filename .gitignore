@@ -1,0 +1,11 @@
+# Local reports, leases and other runtime data
+reports/
+*.log
+*.leases
+*.pid
+*.duid
+__pycache__/
+*.pyc
+
+# Editor/OS files
+.DS_Store
